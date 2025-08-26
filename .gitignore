@@ -1,0 +1,9 @@
+build/
+.vscode
+.gdbinit
+*Project Logs*
+*Project Outputs*
+*.htm
+*.PrjPcbStructure
+__Previews*
+History*
